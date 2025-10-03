@@ -1,0 +1,59 @@
+# 🏛️ SaidPiece — Bhutanese Architecture & Design
+
+Welcome to **SaidPiece**, a modern architecture and design studio inspired by **Bhutanese aesthetics** and contemporary craft.  
+This repository hosts the source code for the official SaidPiece website.
+
+---
+
+## 🌐 Live Demo
+(Coming soon: [https://saidpiece.netlify.app](https://saidpiece.netlify.app))
+
+---
+
+## 📖 About
+SaidPiece is an architecture studio focused on:
+- Preserving **Bhutanese design philosophy** 🏯  
+- Integrating **modern architecture practices** 🏗️  
+- Building **cultural and sustainable spaces** 🌱  
+
+This site was inspired by minimal architectural studios like [Makhno Studio](https://makhnostudio.com/studio).
+
+---
+
+## 🚀 Tech Stack
+- **React.js** — frontend framework
+- **Vite** — blazing fast dev environment
+- **TailwindCSS** — modern utility-first styling
+- **Formspree / Google Sheets** — contact form handling
+- **Netlify** — deployment (planned)
+
+---
+saidpiece/
+├── public/             # Static assets
+├── src/
+│   ├── components/     # React components (Navbar, Footer, etc.)
+│   ├── pages/          # Main pages (Home, About, Studio, Contact)
+│   ├── App.jsx         # Root component
+│   └── index.css       # Global styles
+├── package.json        # Dependencies & scripts
+└── vite.config.js      # Vite configuration
+
+## 🛠️ Getting Started
+
+### Prerequisites
+- Install [Node.js](https://nodejs.org) (LTS version recommended)
+- Install [Git](https://git-scm.com/)
+
+### Clone & Run
+```bash
+# Clone repository
+git clone https://github.com/yourusername/saidpiece.git
+cd saidpiece
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+npm error Missing script: "start"
